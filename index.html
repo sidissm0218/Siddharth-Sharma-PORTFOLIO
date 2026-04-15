@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siddharth Sharma | Portfolio</title>
+    <meta name="description" content="Portfolio of Siddharth Sharma, PGDM Student and Marketing Enthusiast.">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Boxicons for elegant icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Canvas for Tech Particles -->
+    <canvas id="tech-canvas"></canvas>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">SS<span>.</span></div>
+        <nav class="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#education">Education</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="menu-btn"><i class='bx bx-menu'></i></div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section-scroll">
+        <div class="hero-content">
+            <div class="profile-placeholder circular">
+                <!-- Drop profile image here -->
+                <i class='bx bx-user'></i>
+                <img src="" alt="Profile Image" id="user-profile-img" style="display:none;">
+            </div>
+            
+            <h1 class="glitch-text">Hello, I'm <br><span class="highlight typing-text"></span></h1>
+            
+            <p class="subheadline">
+                PGDM Student <span class="divider">|</span> Marketing Enthusiast <span class="divider">|</span> Future Product & Business Professional
+            </p>
+            
+            <div class="location-badge">
+                <i class='bx bx-map'></i> Jhalawar / Greater Noida
+            </div>
+            
+            <div class="hero-buttons">
+                <a href="#skills" class="btn primary-btn"><i class='bx bx-code-block'></i> View My Skills</a>
+                <a href="#contact" class="btn secondary-btn"><i class='bx bx-envelope'></i> Contact Me</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about section-scroll">
+        <h2 class="section-title">About <span>Me</span></h2>
+        <div class="about-container">
+            <div class="about-text glass-card">
+                <i class='bx bxs-quote-alt-left water-mark'></i>
+                <p>I am <strong>Siddharth Sharma</strong>, currently pursuing PGDM from Sparsh Global Business School, Greater Noida. I completed my BBA in General from Sikkim Alpine University. I am passionate about marketing, leadership, and building impactful projects.</p>
+                <p>During my internship with SETU Foundation, I contributed to community development initiatives and assisted in marketing outreach for NGO programs. I have also organized large-scale cricket tournaments where I handled operations, marketing campaigns, and sponsorship outreach.</p>
+                <p>I enjoy leadership roles, decision-making, and collaborating with teams. Along with academics, I have strong involvement in sports and cultural activities.</p>
+            </div>
+            <div class="about-images">
+                <div class="image-placeholder card-style">
+                    <i class='bx bx-image-alt'></i>
+                    <span>Internship / Event Photo 1</span>
+                </div>
+                <div class="image-placeholder card-style">
+                    <i class='bx bx-camera'></i>
+                    <span>Sports / Leadership Photo 2</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section-scroll">
+        <h2 class="section-title">My <span>Skills</span></h2>
+        <div class="skills-grid">
+            <div class="skill-card"><i class='bx border bx-table'></i><h3>MS Excel</h3><div class="progress"><div class="bar" style="width: 90%;"></div></div></div>
+            <div class="skill-card"><i class='bx bx-file-blank' ></i><h3>MS Word</h3><div class="progress"><div class="bar" style="width: 95%;"></div></div></div>
+            <div class="skill-card"><i class='bx bxs-slideshow' ></i><h3>MS PowerPoint</h3><div class="progress"><div class="bar" style="width: 85%;"></div></div></div>
+            <div class="skill-card"><i class='bx bxl-meta' ></i><h3>Canva</h3><div class="progress"><div class="bar" style="width: 90%;"></div></div></div>
+            <div class="skill-card"><i class='bx bx-code-alt' ></i><h3>Trae AI</h3><div class="progress"><div class="bar" style="width: 80%;"></div></div></div>
+            <div class="skill-card"><i class='bx bx-brain' ></i><h3>Google Antigravity</h3><div class="progress"><div class="bar" style="width: 85%;"></div></div></div>
+            <div class="skill-card"><i class='bx bx-analyse' ></i><h3>Decision Making</h3><div class="progress"><div class="bar" style="width: 95%;"></div></div></div>
+            <div class="skill-card"><i class='bx bx-user-voice' ></i><h3>Leadership</h3><div class="progress"><div class="bar" style="width: 90%;"></div></div></div>
+            <div class="skill-card"><i class='bx bx-music' ></i><h3>Choreography</h3><div class="progress"><div class="bar" style="width: 85%;"></div></div></div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications section-scroll">
+        <h2 class="section-title"><span>Certifications</span></h2>
+        <div class="cert-grid">
+            <div class="cert-card glow-on-hover">
+                <i class='bx bxl-google cert-icon'></i>
+                <div class="cert-info">
+                    <h3>Foundations of Digital Marketing & E-Commerce</h3>
+                    <p>Coursera</p>
+                </div>
+                <div class="cert-image-placeholder"><i class='bx bx-image-add'></i></div>
+            </div>
+            <div class="cert-card glow-on-hover">
+                <i class='bx bxs-megaphone cert-icon'></i>
+                <div class="cert-info">
+                    <h3>Content Marketing</h3>
+                    <p>HubSpot</p>
+                </div>
+                <div class="cert-image-placeholder"><i class='bx bx-image-add'></i></div>
+            </div>
+            <div class="cert-card glow-on-hover">
+                <i class='bx bx-briefcase cert-icon'></i>
+                <div class="cert-info">
+                    <h3>Certified Associate in Project Management (CAPM)</h3>
+                    <p>PMI</p>
+                </div>
+                <div class="cert-image-placeholder"><i class='bx bx-image-add'></i></div>
+            </div>
+            <div class="cert-card glow-on-hover">
+                <i class='bx bx-code-block cert-icon'></i>
+                <div class="cert-info">
+                    <h3>TCS iON Young Professional</h3>
+                    <p>TCS</p>
+                </div>
+                <div class="cert-image-placeholder"><i class='bx bx-image-add'></i></div>
+            </div>
+            <div class="cert-card glow-on-hover">
+                <i class='bx bx-book-bookmark cert-icon'></i>
+                <div class="cert-info">
+                    <h3>English Test (Grade B)</h3>
+                    <p>Cambridge University</p>
+                </div>
+                <div class="cert-image-placeholder"><i class='bx bx-image-add'></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section-scroll">
+        <h2 class="section-title"><span>Education</span> Journey</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-card">
+                    <span class="year">2025 – Present</span>
+                    <h3>Post Graduate Diploma in Management (PGDM)</h3>
+                    <p>Sparsh Global Business School, Greater Noida</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-card">
+                    <span class="year">2021 – 2024</span>
+                    <h3>Bachelors of Business Administration (BBA General)</h3>
+                    <p>Sikkim Alpine University</p>
+                    <span class="score">CGPA: 7.0</span>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-card">
+                    <span class="year">2021</span>
+                    <h3>Class 12 (Commerce)</h3>
+                    <p>CBSE Board</p>
+                    <span class="score">85.6%</span>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-card">
+                    <span class="year">2019</span>
+                    <h3>Class 10</h3>
+                    <p>CBSE Board</p>
+                    <span class="score">72.0%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements section-scroll">
+        <h2 class="section-title">Sports & <span>Achievements</span></h2>
+        <div class="achievements-grid">
+            <div class="achievement-card">
+                <div class="medal-icon"><i class='bx bx-medal'></i></div>
+                <h3>Junior National Player</h3>
+                <p>Kabaddi</p>
+            </div>
+            <div class="achievement-card">
+                <div class="medal-icon"><i class='bx bx-medal'></i></div>
+                <h3>Junior National Player</h3>
+                <p>Handball</p>
+            </div>
+            <div class="achievement-card">
+                <div class="medal-icon"><i class='bx bx-trophy'></i></div>
+                <h3>State Level Player</h3>
+                <p>Basketball, Cricket, Kho-Kho</p>
+            </div>
+            <div class="achievement-card">
+                <div class="medal-icon"><i class='bx bxs-award'></i></div>
+                <h3>West Zone</h3>
+                <p>Handball</p>
+            </div>
+            <div class="achievement-card">
+                <div class="medal-icon"><i class='bx bx-star'></i></div>
+                <h3>District Level</h3>
+                <p>Volleyball</p>
+            </div>
+        </div>
+        <div class="image-placeholder wrapper-wide mt-4">
+            <i class='bx bx-images'></i>
+            <span>Upload Sports / Event Gallery Here</span>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-scroll">
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <div class="contact-container">
+            <!-- Contact Info -->
+            <div class="contact-info glass-card">
+                <h3>Let's Connect</h3>
+                <p>I'm always open to discussing new opportunities, collaborations, and projects.</p>
+                
+                <div class="info-items">
+                    <div class="info-item">
+                        <i class='bx bx-phone'></i>
+                        <span>+91 8079060417</span>
+                    </div>
+                    <div class="info-item">
+                        <i class='bx bx-envelope'></i>
+                        <a href="mailto:siddharthsharma1802@gmail.com">siddharthsharma1802@gmail.com</a>
+                    </div>
+                    <div class="info-item">
+                        <i class='bx bxl-linkedin-square'></i>
+                        <!-- Placeholder link -->
+                        <a href="#" target="_blank">LinkedIn Profile</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form glass-card">
+                <form id="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                        <i class='bx bx-user'></i>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Email Address</label>
+                        <i class='bx bx-envelope'></i>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" required placeholder=" " rows="5"></textarea>
+                        <label for="message">Your Message</label>
+                        <i class='bx bx-message-square-detail'></i>
+                    </div>
+                    <button type="submit" class="btn primary-btn submit-btn">
+                        <span>Send Message</span> <i class='bx bx-send'></i>
+                    </button>
+                    <div id="form-status" class="form-status hidden"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h2 class="footer-logo">Siddharth Sharma</h2>
+            <p>Marketing & Business Student</p>
+            <div class="social-links">
+                <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="mailto:siddharthsharma1802@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a>
+                <a href="tel:+918079060417" aria-label="Phone"><i class='bx bx-phone'></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Siddharth Sharma. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- App Scripts -->
+    <script src="js/main.js"></script>
+    <!-- Include EmailJS Script locally or mapped in README for actual production usage -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</body>
+</html>
